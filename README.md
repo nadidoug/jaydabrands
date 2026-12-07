@@ -2,6 +2,10 @@
 
 A fictional creative studio with a real, free digital-product starter guide, original logo demos, a caption pack, and a browser-based brand lab.
 
+## Portfolio context
+
+A demonstration of digital-product website delivery, including responsive presentation, downloadable content, consent controls, and optional backend analytics. JayNova is a fictional studio, not a claim of paid client work.
+
 ## Free starter guide
 
 `assets/jaynova-digital-product-starter-guide.pdf` is a 12-page original beginner workbook. It covers choosing a useful product, defining an audience, outlining and drafting, using AI responsibly, testing, packaging, privacy basics, and a first-week plan. No account, email address, payment, or optional analytics consent is required.
